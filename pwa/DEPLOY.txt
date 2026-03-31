@@ -1,0 +1,48 @@
+﻿===========================================================
+  Caricature Prompt Builder - PWA Deployment Guide
+===========================================================
+
+Upload the contents of this folder to any HTTPS static host
+and users can install the app from their browser.
+
+-----------------------------------------------------------
+  OPTION A: Netlify Drop  (Easiest - 60 seconds)
+-----------------------------------------------------------
+1. Go to:  https://app.netlify.com/drop
+2. Drag the entire "pwa" folder onto the page
+3. You get a live HTTPS URL immediately
+4. Users can install from Chrome / Edge / Safari
+
+-----------------------------------------------------------
+  OPTION B: GitHub Pages  (Free + permanent URL)
+-----------------------------------------------------------
+1. Create a new GitHub repo
+2. Push contents of this pwa\ folder to the repo root:
+     git init
+     git add .
+     git commit -m "Deploy PWA"
+     git remote add origin https://github.com/YOU/REPO.git
+     git push -u origin main
+3. Repo Settings > Pages > Source: main / (root)
+4. URL will be: https://YOU.github.io/REPO/
+
+-----------------------------------------------------------
+  OPTION C: Vercel  (Fast CDN, free tier)
+-----------------------------------------------------------
+1. npm install -g vercel
+2. cd into this pwa\ folder
+3. Run: vercel
+4. Follow the prompts - live in ~30 seconds
+
+-----------------------------------------------------------
+  REPLACING THE PLACEHOLDER ICONS
+-----------------------------------------------------------
+Swap these with your real logo before deploying:
+  icons\icon-192.png   (192x192 PNG)
+  icons\icon-512.png   (512x512 PNG)
+
+Free generator: https://realfavicongenerator.net
+Tip: start with a 1024x1024 PNG for best results.
+
+NOTE: The "Install App" prompt only appears over HTTPS.
+All three options above provide HTTPS automatically.
